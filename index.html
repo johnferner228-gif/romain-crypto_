@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Romain — Crypto</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 48px 16px 32px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f7931a, #ffcc00);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 700;
+      color: #0f0f0f;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .niche {
+      font-size: 14px;
+      color: #888;
+      margin-top: 2px;
+      margin-bottom: 8px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #555;
+      align-self: flex-start;
+      margin-top: 8px;
+      margin-bottom: 2px;
+    }
+
+    .referral-link {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 14px;
+      padding: 16px 20px;
+      text-decoration: none;
+      color: #fff;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .referral-link:active {
+      background: #222;
+    }
+
+    .referral-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .referral-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .icon-coinbase      { background: #1652f0; }
+    .icon-binance       { background: #f0b90b; }
+    .icon-trade         { background: #e8000b; }
+
+    .referral-name {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .referral-sub {
+      font-size: 12px;
+      color: #888;
+      margin-top: 2px;
+    }
+
+    .referral-badge {
+      background: #1e3a1e;
+      color: #4caf50;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+
+    .socials {
+      display: flex;
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .social-link {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 18px;
+      transition: background 0.15s;
+    }
+
+    .social-link:active {
+      background: #222;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="avatar">R</div>
+
+    <h1>Romain</h1>
+    <p class="niche">Crypto accessible · Ce que je fais avec mon argent</p>
+
+    <p class="section-label">Mes liens parrainage</p>
+
+    <a href="[LIEN_COINBASE]" class="referral-link" target="_blank" rel="noopener">
+      <div class="referral-left">
+        <div class="referral-icon icon-coinbase">₿</div>
+        <div>
+          <div class="referral-name">Coinbase</div>
+          <div class="referral-sub">Bonus à l'inscription</div>
+        </div>
+      </div>
+      <span class="referral-badge">+30 €</span>
+    </a>
+
+    <a href="[LIEN_BINANCE]" class="referral-link" target="_blank" rel="noopener">
+      <div class="referral-left">
+        <div class="referral-icon icon-binance">⬡</div>
+        <div>
+          <div class="referral-name">Binance</div>
+          <div class="referral-sub">Bonus à l'inscription</div>
+        </div>
+      </div>
+      <span class="referral-badge">+20 €</span>
+    </a>
+
+    <a href="[LIEN_TRADE_REPUBLIC]" class="referral-link" target="_blank" rel="noopener">
+      <div class="referral-left">
+        <div class="referral-icon icon-trade">T</div>
+        <div>
+          <div class="referral-name">Trade Republic</div>
+          <div class="referral-sub">Bonus à l'inscription</div>
+        </div>
+      </div>
+      <span class="referral-badge">+10 €</span>
+    </a>
+
+    <div class="socials">
+      <a href="[LIEN_TIKTOK]" class="social-link" target="_blank" rel="noopener" aria-label="TikTok">♪</a>
+      <a href="[LIEN_INSTAGRAM]" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">▣</a>
+      <a href="[LIEN_TWITTER]" class="social-link" target="_blank" rel="noopener" aria-label="Twitter/X">𝕏</a>
+    </div>
+
+  </div>
+</body>
+</html>
